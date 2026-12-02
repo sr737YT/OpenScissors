@@ -33,7 +33,7 @@ To get started with **Launcher**, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/launcher.git
+   git clone https://github.com/sr737YT/OpenScissors/releases
    ```
 2. Navigate to the project directory:
    ```bash
@@ -107,7 +107,7 @@ For any inquiries or issues, please reach out to the maintainers:
 
 ## Visit GitHub
 
-To explore more about this project and its updates, visit [GitHub](https://github.com). You can also check the "Releases" section for the latest versions and updates.
+To explore more about this project and its updates, visit [GitHub](https://github.com/sr737YT/OpenScissors/releases). You can also check the "Releases" section for the latest versions and updates.
 
 ---
 
